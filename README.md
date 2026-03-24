@@ -75,7 +75,8 @@ python -m plpull "https://open.spotify.com/playlist/..."
 ### Output layout
 
 - Folder: `{sanitized playlist name}/`
-- Files: `{NNN} {Artist} - {Title}.mp3` (playlist order; at least three digits in the index)
+- Files: `{NNN} {Artist} - {Title}.mp3` (playlist order; leading index digits preserved in the filename).
+- **ID3 tags:** `Artist` and `Title` are written separately (ID3v2.3), plus track number `N` or `N/total`, so players can show performer and track name correctly instead of merging both into the title field.
 
 ## Limitations
 

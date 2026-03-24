@@ -99,6 +99,7 @@ def download_playlist(
                     artists=tr.artists,
                     title=tr.title,
                     pad_width=pad,
+                    total_tracks=len(tracks),
                 )
             except Exception as e:
                 failed.append((tr.index, tr.artists, tr.title, str(e)))
