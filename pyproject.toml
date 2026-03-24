@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plpull"
+version = "0.1.0"
+description = "Download public playlists to MP3 (embed metadata + yt-dlp)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Fesmofet" }]
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.9.0",
+    "spotipy>=2.23.0",
+    "yt-dlp>=2024.3.10",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+plpull = "plpull.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
